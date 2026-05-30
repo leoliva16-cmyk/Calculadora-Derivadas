@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Derivadas Algebraicas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.2/math.js"></script>
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h1>Calculadora de Derivadas Algebraicas</h1>
+
+    <p>Ingrese una función matemática en términos de x:</p>
+
+    <input
+        type="text"
+        id="funcion"
+        placeholder="Ejemplo: x^3+2*x^2+5"
+    >
+
+    <div class="botones">
+        <button onclick="derivar()">Derivar</button>
+        <button onclick="limpiar()">Limpiar</button>
+    </div>
+
+    <h2>Resultado</h2>
+
+<div id="resultado" class="resultado">
+    Esperando función...
+</div>
+
+<h2>Historial</h2>
+
+<div id="historial" class="historial">
+    No hay operaciones realizadas.
+</div>
+
+<hr>
+
+<p><strong>Autor:</strong> Leonel Oliva</p>
+
+<p id="fecha"></p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
